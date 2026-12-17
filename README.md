@@ -74,18 +74,6 @@ SvelteKit experience with animated card draws, AI-generated interpretations and 
 
 ---
 
-### 🧠 Veridict
-AI-powered platform analyzing websites through quality, caching and knowledge reuse.
-
-<a href="https://github.com/Hilden202/veridict-frontend">
-  <img
-    src="https://raw.githubusercontent.com/Hilden202/HildenMedia/main/images/Veridict-banner.png"
-    alt="Veridict"
-  />
-</a>
-
----
-
 ### 🎙️ Hilden Visioner
 En utforskande podcast om tid, verklighet, information och medvetande — där fysik, filosofi och tankeexperiment möts.
 
