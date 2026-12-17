@@ -23,6 +23,18 @@ Personal dev brand, ambient portfolio experience and creative tech universe.
 
 ---
 
+### 🧪 Hilden Labs
+A growing collection of apps I build and use: creative 3D tools, games, simulations, and everyday utilities. The apps work on their own and connect where it makes sense.
+
+<a href="https://labs.hildenmedia.se/">
+  <img
+    src="https://labs.hildenmedia.se/api/public/banner"
+    alt="Hilden Labs – current public apps and experiments"
+  />
+</a>
+
+---
+
 ### ❤️ SarasBlogg
 API-first .NET monorepo with Razor Pages, SvelteKit, PostgreSQL, AI moderation and CI/CD.
 
